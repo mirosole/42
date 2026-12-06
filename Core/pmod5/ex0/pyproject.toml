@@ -1,0 +1,10 @@
+[tool.poetry]
+name = "sealed-laboratory"
+version = "1.0.0"
+description = "The Codex - Exercise 0"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.13"
+pandas = "2.2.3"
+numpy = "1.26.4"
